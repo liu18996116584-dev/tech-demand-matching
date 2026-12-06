@@ -1,0 +1,25 @@
+{
+  "_comment": "虚构示例（mock）。分数与理由仅为格式示意。",
+  "matches": [
+    {
+      "demand_id": "DEM-MOCK-001",
+      "achievement_id": "ACH-MOCK-001",
+      "direction": "需求到成果",
+      "field_hit": true,
+      "keyword_score": 0.82,
+      "rerank_rank": 1,
+      "confidence": "中高",
+      "reason": "同属生物制造，且都围绕发酵过程的在线或近线检测；成果侧重近红外建模，需求还包含菌浓，需人工确认是否覆盖目标指标。"
+    },
+    {
+      "demand_id": "DEM-MOCK-002",
+      "achievement_id": "ACH-MOCK-002",
+      "direction": "需求到成果",
+      "field_hit": true,
+      "keyword_score": 0.88,
+      "rerank_rank": 1,
+      "confidence": "中高",
+      "reason": "领域一致，关键词在低功耗、能量采集上重叠；成果为原理样机，与需求中的长期供电仍有工程距离。"
+    }
+  ]
+}
